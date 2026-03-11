@@ -1,18 +1,34 @@
-# 🔍 LENS: The Relationship Intelligence System
+# Lens: The Digital Sanctuary
 
-Lens is a high-fidelity protective operating system designed for individuals navigating complex interpersonal dynamics. It provides real-time AI intelligence, secure evidence management, and somatic recovery tools.
+Lens is a minimalist, calming web prototype for personal safety and emotional recovery.
 
-### 🚀 Core Modules
-- **Intelligence Engine:** Identifies psychological tactics and architects non-reactive responses.
-- **Evidence Archive:** An encrypted, time-stamped database for pattern documentation.
-- **Communication Buffer:** Proactive filters to prevent JADE-ing and provide scripted boundaries.
-- **Recovery Horizon:** Somatic regulation and cognitive training to rebuild intuition.
+## What is included
 
-### 🎨 Visual Identity
-- **Style:** Zen-Modern / Optical-Grade Minimalist.
-- **Philosophy:** Clarity over Decoration. High legibility for all ages (Gen X to Alpha).
+### 6-page onboarding
+1. Validation message
+2. Mission / help list
+3. Personal setup questions
+4. Priority goal selection
+5. Security and stealth overview
+6. Paywall with 7-day trial and pricing options
 
-### 🔒 Safety Protocol
-- E2EE (End-to-End Encryption).
-- Stealth redirection (Panic Button).
-- Disguised billing and icon masking.
+### Home experience (4 core features)
+1. **Analyzer** (message analysis + freemium/premium outputs)
+2. **The Vault** (event logging + weekly insights + premium export gate)
+3. **Shield** (gray rock scripts + JADE filter + no-contact streak)
+4. **Rebuild** (scenario training + 60s breathing + boundary builder)
+
+### Navigation and safety
+- Bottom home navigation
+- Right-side profile panel (streaks, milestones, saved analyses, subscription, privacy)
+- Center panic button that redirects to a banana bread Google page
+
+## Run locally
+
+Because this is plain HTML/CSS/JS, you can open `index.html` directly or run:
+
+```bash
+python -m http.server 8080
+```
+
+Then visit `http://localhost:8080`.
